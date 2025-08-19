@@ -1,0 +1,37 @@
+{
+  "name": "district-smart-platform",
+  "version": "1.0.0",
+  "description": "District Smart Hub - A platform to integrate district-level services with AI, cloud, and mobile/web solutions.",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev:backend": "cd backend && nodemon server.js",
+    "dev:frontend": "cd frontend-web && next dev",
+    "dev:mobile": "cd mobile-app && expo start",
+    "build:frontend": "cd frontend-web && next build",
+    "start:frontend": "cd frontend-web && next start",
+    "test:backend": "cd backend && jest",
+    "test:frontend": "cd frontend-web && npm run test",
+    "test:mobile": "cd mobile-app && npm run test"
+  },
+  "keywords": [
+    "district",
+    "ai",
+    "nextjs",
+    "nodejs",
+    "react-native",
+    "smart-hub"
+  ],
+  "author": "Pradyuman Yadav",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "jest": "^29.7.0"
+  }
+}
